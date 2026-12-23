@@ -6,7 +6,7 @@ brew install ichanzhar/tap/adf
 
 | Formula | What it is |
 |---|---|
-| [adf](https://github.com/ichanzhar/adf-cli) | Read, search and write Jira and Confluence Cloud from the terminal |
+| [adf](https://github.com/ichanzhar/adf-cli) | AI friendly Read, search and write Jira and Confluence Cloud tool|
 
 ## Release a new version of adf
 
