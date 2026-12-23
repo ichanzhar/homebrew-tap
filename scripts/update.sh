@@ -33,7 +33,7 @@ mkdir -p Formula
 cat > Formula/adf.rb <<RUBY
 # Written by scripts/update.sh. Edit the script, not this file.
 class Adf < Formula
-  desc "Read, search and write Jira and Confluence Cloud from the terminal"
+  desc "AI friendy Read, search and write Jira and Confluence Cloud cli"
   homepage "https://github.com/$repo"
   license "MIT"
 
